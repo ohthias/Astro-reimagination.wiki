@@ -10,7 +10,7 @@
 - white: #f3f3f3;
 - black: #0b1215;
 
-## Shadows
+# Shadows
 
 - white-shadow: #f3f3f376;
 - shadow-shadow: #05061e76;
