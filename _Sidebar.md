@@ -1,4 +1,4 @@
-- [Home](./Home.md)
+- [Home](./wiki)
 - **Introdução**
   - [Sobre o Astro](./Sobre.md)
   - [Recursos](./Recursos.md)
